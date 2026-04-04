@@ -3,7 +3,7 @@
 A full-stack budget tracking application built with React, Node.js, Express, PostgreSQL, and Prisma.
 
 ## Live Demo
-Coming soon
+[https://budget-tracker-cyan-omega.vercel.app](https://budget-tracker-cyan-omega.vercel.app)
 
 ## Features
 - User authentication with JWT (register/login)
