@@ -3,7 +3,7 @@ import { useAuth } from '../context/AuthContext'
 import axios from 'axios'
 import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from 'recharts'
 
-const API = 'http://localhost:5001/api'
+const API = 'https://budget-tracker-api-fol4.onrender.com/api'
 const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899']
 const CATEGORIES = ['Food', 'Transport', 'Shopping', 'Bills', 'Work', 'Health', 'Other']
 

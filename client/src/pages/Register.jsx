@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useAuth } from '../context/AuthContext'
 import axios from 'axios'
 
-const API = 'http://localhost:5001/api'
+const API = 'https://budget-tracker-api-fol4.onrender.com/api'
 
 export default function Register({ onSwitch }) {
   const { login } = useAuth()
